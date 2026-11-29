@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T15:58:20.661236+00:00",
+  "generated_at": "2026-11-29T16:00:42.542305+00:00",
   "source": "Amazon author-page discoveries merged with curated seeds and enriched with Amazon/Google Books metadata.",
-  "discovered_count": 54,
-  "catalog_count": 137,
+  "discovered_count": 56,
+  "catalog_count": 140,
   "books": [
     {
       "asin": "B0CHW2WX5W",
@@ -159,6 +159,16 @@
       "google_books_status": "no-title",
       "amazon_title_status": "unavailable",
       "slug": "amazon-edition-b0cns5znwc"
+    },
+    {
+      "asin": "B0CNTZFQRG",
+      "title": "Amazon edition — B0CNTZFQRG",
+      "author": "Jagdish Krishanlal Arora",
+      "genre": "other",
+      "amazon_url": "https://www.amazon.com/dp/B0CNTZFQRG",
+      "google_books_status": "no-title",
+      "amazon_title_status": "unavailable",
+      "slug": "amazon-edition-b0cntzfqrg"
     },
     {
       "asin": "B0CPV1R41P",
@@ -481,6 +491,16 @@
       "slug": "amazon-edition-b0h8mg4k88"
     },
     {
+      "asin": "B0HF95K2WM",
+      "title": "Amazon edition — B0HF95K2WM",
+      "author": "Jagdish Krishanlal Arora",
+      "genre": "other",
+      "amazon_url": "https://www.amazon.com/dp/B0HF95K2WM",
+      "google_books_status": "no-title",
+      "amazon_title_status": "unavailable",
+      "slug": "amazon-edition-b0hf95k2wm"
+    },
+    {
       "asin": "B0HF9T3L5L",
       "title": "Amazon edition — B0HF9T3L5L",
       "author": "Jagdish Krishanlal Arora",
@@ -763,6 +783,17 @@
       "cover": "https://m.media-amazon.com/images/P/B0CNTH8KFZ.01.L.jpg",
       "slug": "india-independence-through-non-violence",
       "google_books_status": "error",
+      "google_books_error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "asin": "B0CNZPFKF7",
+      "title": "India Independence Through Non Violence: Arora, Jagdish Krishanlal: 9798869806680",
+      "author": "Jagdish Krishanlal Arora",
+      "genre": "other",
+      "amazon_url": "https://www.amazon.com/dp/B0CNZPFKF7",
+      "google_books_status": "error",
+      "amazon_title_status": "found",
+      "slug": "india-independence-through-non-violence-arora-jagdish-krishanlal-9798869806680",
       "google_books_error": "HTTP Error 429: Too Many Requests"
     },
     {
