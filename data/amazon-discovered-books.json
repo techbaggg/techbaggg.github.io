@@ -1,7 +1,7 @@
 {
   "source": "https://www.amazon.com/stores/Jagdish-Arora/author/B07FB9KSB6",
-  "checked_at": "2026-12-02T04:00:36.360840+00:00",
-  "count": 56,
+  "checked_at": "2026-12-06T16:09:40.333361+00:00",
+  "count": 53,
   "books": [
     {
       "asin": "B0B61WHCR6",
@@ -78,18 +78,6 @@
     {
       "asin": "B0CRHT9CL9",
       "amazon_url": "https://www.amazon.com/dp/B0CRHT9CL9"
-    },
-    {
-      "asin": "B0CWBMMQ3K",
-      "amazon_url": "https://www.amazon.com/dp/B0CWBMMQ3K"
-    },
-    {
-      "asin": "B0CXJ3L561",
-      "amazon_url": "https://www.amazon.com/dp/B0CXJ3L561"
-    },
-    {
-      "asin": "B0CXJKTF4X",
-      "amazon_url": "https://www.amazon.com/dp/B0CXJKTF4X"
     },
     {
       "asin": "B0D8JXGFHG",
@@ -176,10 +164,6 @@
       "amazon_url": "https://www.amazon.com/dp/B0H7269Q36"
     },
     {
-      "asin": "B0H72B9YLP",
-      "amazon_url": "https://www.amazon.com/dp/B0H72B9YLP"
-    },
-    {
       "asin": "B0H72H2JV6",
       "amazon_url": "https://www.amazon.com/dp/B0H72H2JV6"
     },
@@ -226,6 +210,10 @@
     {
       "asin": "B0HF9T3L5L",
       "amazon_url": "https://www.amazon.com/dp/B0HF9T3L5L"
+    },
+    {
+      "asin": "B0HJX72BNV",
+      "amazon_url": "https://www.amazon.com/dp/B0HJX72BNV"
     }
   ]
 }
