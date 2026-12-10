@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T22:06:43.208339+00:00",
+  "generated_at": "2026-12-10T23:46:32.943302+00:00",
   "source": "Amazon author-page discoveries merged with curated seeds and enriched with Amazon/Google Books metadata.",
-  "discovered_count": 53,
-  "catalog_count": 140,
+  "discovered_count": 54,
+  "catalog_count": 143,
   "books": [
     {
       "asin": "B0CHW2WX5W",
@@ -399,6 +399,16 @@
       "google_books_status": "no-title",
       "amazon_title_status": "unavailable",
       "slug": "amazon-edition-b0h72b9ylp"
+    },
+    {
+      "asin": "B0H72CRSLY",
+      "title": "Amazon edition — B0H72CRSLY",
+      "author": "Jagdish Krishanlal Arora",
+      "genre": "other",
+      "amazon_url": "https://www.amazon.com/dp/B0H72CRSLY",
+      "google_books_status": "no-title",
+      "amazon_title_status": "unavailable",
+      "slug": "amazon-edition-b0h72crsly"
     },
     {
       "asin": "B0H72H2JV6",
@@ -1322,6 +1332,28 @@
       "cover": "https://m.media-amazon.com/images/P/B0CL3T2NXZ.01.L.jpg",
       "slug": "the-ramayana",
       "google_books_status": "error",
+      "google_books_error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "asin": "B0CQP7Q77Q",
+      "title": "The Ramayana: Arora, Jagdish Krishanlal: 9798864489741",
+      "author": "Jagdish Krishanlal Arora",
+      "genre": "other",
+      "amazon_url": "https://www.amazon.com/dp/B0CQP7Q77Q",
+      "google_books_status": "error",
+      "amazon_title_status": "found",
+      "slug": "the-ramayana-arora-jagdish-krishanlal-9798864489741",
+      "google_books_error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "asin": "B0CP9XN41D",
+      "title": "The Ramayana: Arora, Jagdish Krishanlal: 9798870464251",
+      "author": "Jagdish Krishanlal Arora",
+      "genre": "other",
+      "amazon_url": "https://www.amazon.com/dp/B0CP9XN41D",
+      "google_books_status": "error",
+      "amazon_title_status": "found",
+      "slug": "the-ramayana-arora-jagdish-krishanlal-9798870464251",
       "google_books_error": "HTTP Error 429: Too Many Requests"
     },
     {
