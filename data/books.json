@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T17:47:56.648461+00:00",
+  "generated_at": "2026-12-17T13:59:17.680577+00:00",
   "source": "Amazon author-page discoveries merged with curated seeds and enriched with Amazon/Google Books metadata.",
-  "discovered_count": 54,
-  "catalog_count": 143,
+  "discovered_count": 53,
+  "catalog_count": 145,
   "books": [
     {
       "asin": "B0CHW2WX5W",
@@ -109,6 +109,16 @@
       "google_books_status": "no-title",
       "amazon_title_status": "unavailable",
       "slug": "amazon-edition-b0cczxqrmy"
+    },
+    {
+      "asin": "B0CFZG3Q92",
+      "title": "Amazon edition — B0CFZG3Q92",
+      "author": "Jagdish Krishanlal Arora",
+      "genre": "other",
+      "amazon_url": "https://www.amazon.com/dp/B0CFZG3Q92",
+      "google_books_status": "no-title",
+      "amazon_title_status": "unavailable",
+      "slug": "amazon-edition-b0cfzg3q92"
     },
     {
       "asin": "B0CH2QRJ6P",
@@ -479,6 +489,16 @@
       "google_books_status": "no-title",
       "amazon_title_status": "unavailable",
       "slug": "amazon-edition-b0h87mp4r9"
+    },
+    {
+      "asin": "B0H8MBY1NM",
+      "title": "Amazon edition — B0H8MBY1NM",
+      "author": "Jagdish Krishanlal Arora",
+      "genre": "other",
+      "amazon_url": "https://www.amazon.com/dp/B0H8MBY1NM",
+      "google_books_status": "no-title",
+      "amazon_title_status": "unavailable",
+      "slug": "amazon-edition-b0h8mby1nm"
     },
     {
       "asin": "B0H8MF3NNV",
